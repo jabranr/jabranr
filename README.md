@@ -6,13 +6,17 @@ I am a Senior Software Engineer and Tech Lead at [Sky UK](https://careers.sky.co
 
 Here are some of my personal productivity tools:
 
-- [Workflows](https://github.com/workflows)
+- [Workflows](https://github.com/jabranr/workflows)
   - collection of reusable GitHub actions and workflows
-- [AI Skills](https://github.com/skills)
+- [AI Skills](https://github.com/jabranr/skills)
   - collection of AI Agents Skills for personal development and productivity tools
 
 Here are some of my personal projects:
 
+- [Simple Signups](https://simple-signups.com)
+  - managed backend for any form with spam protection, double opt-in, analytics, webhooks, email services integration, and much more
+- [SecureCI CLI](https://secure-ci.dev/docs/)
+  - run, validate, pin, set up organisation level governance to the GitHub actions/workflow locally and in CI, to stay up-to-date with supply-chain and cyber attacks
 - [Childcare Vouchers](https://childcare-vouchers.uk)
   - a directory of businesses accepting childcare vouchers as a method of payment
 - [Work Clock](https://work-clock.pages.dev)
